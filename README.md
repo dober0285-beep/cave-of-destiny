@@ -1,2 +1,10 @@
-# cave-of-destiny
+# Пещера Судьбы 🐉
+
 Текстовый квест на Python. Твой первый шаг в мир приключений!
+
+## Как запустить
+1. Установи Python 3.x
+2. Скачай `cave_of_destiny.py`
+3. Запусти в терминале:  
+   ```bash
+   python cave_of_destiny.py
